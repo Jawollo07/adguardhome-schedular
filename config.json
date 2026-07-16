@@ -1,0 +1,8 @@
+{
+    "agh_config": {
+        "url": "https://dns-manage.mcjj.de:443",
+        "username": "Admin",
+        "password": "MCJJserver2024@dns"
+    },
+    "client_schedules": []
+}
